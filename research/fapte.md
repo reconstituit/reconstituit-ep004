@@ -7,6 +7,8 @@ Tărie: A = instituție sau mai multe redacții; B = o singură sursă bună; C 
 | 28/29 mai 2026: F-16 decolează la 01:19 de la Fetești | MApN prin TVR Info, Viața Liberă | A |
 | alarme aeriene: 01:48 Tulcea, 01:50 Galați | ministrul de Interne, PS News | B |
 | ~02:00: o dronă Geran-2, cu încărcătură, lovește un bloc de 10 etaje din Mazepa, Galați; incendiu la etajul 10, stins până la 02:33 | Agerpres, Viața Liberă, TVR Info | A |
+| RO-Alert la 01:52; impact 01:59 sau 02:02, după sursă | Radio România Actualități, Monitorul de Galați, Observator | A / ora impactului C |
+| un locatar a crezut că e alertă de vânt | Monitorul de Galați | B |
 | doi răniți; aproximativ 70 de evacuați (alte surse: peste 200) | Agerpres; Lifebag | A / cifra mare C |
 | CSAT îl expulzează pe consulul general rus la Constanța | Agerpres | A |
 | SUA ar fi cerut României să nu activeze articolul 4 | „surse Euronews” | C, doar atribuit |
@@ -52,5 +54,9 @@ Tărie: A = instituție sau mai multe redacții; B = o singură sursă bună; C 
 | bărbații 18–60 nu mai pot ieși din țară | CNN prin Europa Liberă | A |
 | 57 de civili morți în prima zi, după datele oficiale | Berfrois | B, de căutat sursa oficială |
 
+| plățile fără numerar și cardurile au funcționat; plafon de retragere 100.000 de hrivne | Banca Națională a Ucrainei; OSW; Kyiv Independent | A |
+| școlile închise la Kiev, spitalele în regim intensiv | NBC News | A |
+| întrerupere mare la furnizorul GigaTrans, 26 feb | NetBlocks prin ERR | A |
+
 ## De găsit
-Curentul, apa, internetul și plățile cu cardul în Ucraina, zilele 1–3 · evaluarea MApN din 2026 · textul legii în MO · cine decide starea de asediu și în cât timp (OUG 1/1999) · copiii la școală și evacuarea.
+Curentul și apa în Ucraina, zilele 1–3 · evaluarea MApN din 2026 · textul legii în MO · cine decide starea de asediu și în cât timp (OUG 1/1999) · copiii la școală și evacuarea.

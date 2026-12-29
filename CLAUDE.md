@@ -4,7 +4,7 @@ Regulile canalului: `reconstituit-core/CLAUDE.md` și `docs/adr/`. Aici: harta e
 | Ce | Unde |
 |---|---|
 | Fapte | `research/fapte.md` |
-| Povestea | `plans/poveste-v1.md` |
+| Povestea | `plans/poveste-v2.md` |
 | Cererea măsurată | `reconstituit-core/research/romania-atac-cerere-2026-12-30.md` |
 
 Pornit la cererea proprietarului, 30 dec 2026, 00:29, în paralel cu Cuba. Titlu de lucru: „Primele 72 de ore: dacă România ar fi atacată” (nefinal).

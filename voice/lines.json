@@ -1,0 +1,954 @@
+[
+ {
+  "id": "a01",
+  "cap": "Șase minute",
+  "cine": "N",
+  "tip": "R",
+  "text": "Unu și cincizeci și doi, noaptea. Telefoanele sună în tot orașul.",
+  "misca": "beznă; un ecran se aprinde; geamurile unui bloc prind lumină unul câte unul"
+ },
+ {
+  "id": "a02",
+  "cap": "Șase minute",
+  "cine": "N",
+  "tip": "R",
+  "text": "Un om se uită la telefon. Crede că vine vântul.",
+  "misca": "o mână întoarce telefonul cu fața în jos"
+ },
+ {
+  "id": "a03",
+  "cap": "Șase minute",
+  "cine": "N",
+  "tip": "R",
+  "text": "Se culcă la loc.",
+  "misca": "perna; perdeaua începe să tremure, un motor subțire, departe"
+ },
+ {
+  "id": "a04",
+  "cap": "Șase minute",
+  "cine": "N",
+  "tip": "R",
+  "text": "Nu era vântul.",
+  "misca": "geamul vibrează; tăcere; lumina umple strada"
+ },
+ {
+  "id": "a05",
+  "cap": "Șase minute",
+  "cine": "N",
+  "tip": "R",
+  "text": "Șase minute. Atât a avut Galațiul.",
+  "misca": "ceasul de perete, căzut, la două fără două minute"
+ },
+ {
+  "id": "a06",
+  "cap": "Șase minute",
+  "cine": "N",
+  "tip": "R",
+  "text": "S-a întâmplat pe bune, pe douăzeci și nouă mai. Doi oameni au ajuns la spital.",
+  "misca": "ARHIVĂ, cu sursa"
+ },
+ {
+  "id": "a07",
+  "cap": "Șase minute",
+  "cine": "N",
+  "tip": "R",
+  "text": "Drona era rusească. Și a fost una singură.",
+  "misca": "un singur punct pe o hartă neagră"
+ },
+ {
+  "id": "a08",
+  "cap": "Șase minute",
+  "cine": "N",
+  "tip": "S",
+  "text": "De aici încolo, îți arătăm un scenariu. Blocul și oamenii sunt inventați. Legile și cifrele, nu.",
+  "misca": "se construiește blocul 3D, etaj cu etaj; apare eticheta „Scenariu”"
+ },
+ {
+  "id": "a09",
+  "cap": "Șase minute",
+  "cine": "N",
+  "tip": "S",
+  "text": "E un bloc ca al tău. Zece etaje. Și un adăpost, la subsol.",
+  "misca": "camera coboară prin secțiunea blocului"
+ },
+ {
+  "id": "a10",
+  "cap": "Șase minute",
+  "cine": "N",
+  "tip": "S",
+  "text": "Dacă, într-o noapte, ai avea și tu șase minute?",
+  "misca": "scara se întunecă, treaptă cu treaptă"
+ },
+ {
+  "id": "a11",
+  "cap": "Șase minute",
+  "cine": "N",
+  "tip": "S",
+  "text": "Adăpostul e încuiat.",
+  "misca": "lacătul se leagănă"
+ },
+ {
+  "id": "a12",
+  "cap": "Șase minute",
+  "cine": "N",
+  "tip": "S",
+  "text": "Cine are cheia?",
+  "misca": "TITLU pe lacăt"
+ },
+ {
+  "id": "b01",
+  "cap": "Omul cu cheia",
+  "cine": "N",
+  "tip": "S",
+  "text": "Cheia e la Dumitru, administratorul. O ține într-un borcan, printre șuruburi.",
+  "misca": "o mână cotrobăie în borcan"
+ },
+ {
+  "id": "b02",
+  "cap": "Omul cu cheia",
+  "cine": "N",
+  "tip": "S",
+  "text": "Dumitru nu crede că vine vreun război.",
+  "misca": "el, din spate, udă florile din scară"
+ },
+ {
+  "id": "b03",
+  "cap": "Omul cu cheia",
+  "cine": "D",
+  "tip": "S",
+  "text": "Ne sperie degeaba. Data trecută erau baloane.",
+  "misca": "stropitoarea se oprește"
+ },
+ {
+  "id": "b04",
+  "cap": "Omul cu cheia",
+  "cine": "N",
+  "tip": "R",
+  "text": "Și are dreptate. Pe cincisprezece decembrie, paisprezece județe au primit alerta. Erau două baloane meteorologice.",
+  "misca": "două baloane trec printre nori, pe hartă se aprind județele"
+ },
+ {
+  "id": "b05",
+  "cap": "Omul cu cheia",
+  "cine": "N",
+  "tip": "R",
+  "text": "Mesajul plecase înainte să se știe ce e pe cer.",
+  "misca": "un punct pe un ecran devine balon"
+ },
+ {
+  "id": "b06",
+  "cap": "Omul cu cheia",
+  "cine": "N",
+  "tip": "S",
+  "text": "La patru stă Irina. Asistentă. Ea nu se ceartă cu nimeni.",
+  "misca": "halatul pe cuier, cheile pe masă"
+ },
+ {
+  "id": "b07",
+  "cap": "Omul cu cheia",
+  "cine": "I",
+  "tip": "S",
+  "text": "Nu știu dacă vine ceva. Știu că, dacă vine, eu sunt de gardă.",
+  "misca": "își leagă părul, se vede doar umbra"
+ },
+ {
+  "id": "b08",
+  "cap": "Omul cu cheia",
+  "cine": "N",
+  "tip": "S",
+  "text": "La doi, Radu. Șofer. Treizeci și patru de ani.",
+  "misca": "un șurub strâns sub o capotă"
+ },
+ {
+  "id": "b09",
+  "cap": "Omul cu cheia",
+  "cine": "R",
+  "tip": "S",
+  "text": "Nu e războiul nostru. Să ne lase în pace.",
+  "misca": "capota se închide"
+ },
+ {
+  "id": "b10",
+  "cap": "Omul cu cheia",
+  "cine": "N",
+  "tip": "S",
+  "text": "Și tatăl Irinei, care le aude pe toate și își vede de rebus.",
+  "misca": "creionul completează un pătrățel"
+ },
+ {
+  "id": "b11",
+  "cap": "Omul cu cheia",
+  "cine": "T",
+  "tip": "S",
+  "text": "Ce-o vrea Dumnezeu.",
+  "misca": "creionul se oprește"
+ },
+ {
+  "id": "b12",
+  "cap": "Omul cu cheia",
+  "cine": "N",
+  "tip": "S",
+  "text": "Patru oameni. Patru păreri. Aceeași scară.",
+  "misca": "blocul secționat, patru geamuri aprinse"
+ },
+ {
+  "id": "b13",
+  "cap": "Omul cu cheia",
+  "cine": "N",
+  "tip": "S",
+  "text": "Poate te-ai recunoscut deja în unul dintre ei.",
+  "misca": "al cincilea geam se aprinde"
+ },
+ {
+  "id": "c01",
+  "cap": "Cât de aproape",
+  "cine": "N",
+  "tip": "R",
+  "text": "Ce știm sigur?",
+  "misca": "Dunărea, noaptea; un far de navă"
+ },
+ {
+  "id": "c02",
+  "cap": "Cât de aproape",
+  "cine": "N",
+  "tip": "R",
+  "text": "Că războiul din Ucraina, pornit de Rusia, se aude de pe malul nostru.",
+  "misca": "pe apă tremură o lumină de pe celălalt mal"
+ },
+ {
+  "id": "c03",
+  "cap": "Cât de aproape",
+  "cine": "N",
+  "tip": "R",
+  "text": "Pe optsprezece decembrie, lângă Sulina, dronele au lovit trei nave comerciale.",
+  "misca": "harta 3D a gurilor Dunării; trei nave, fum"
+ },
+ {
+  "id": "c04",
+  "cap": "Cât de aproape",
+  "cine": "N",
+  "tip": "R",
+  "text": "Între douăzeci și șase și douăzeci și nouă decembrie, Tulcea și Galațiul au primit treisprezece alerte.",
+  "misca": "treisprezece bătăi de lumină pe hartă"
+ },
+ {
+  "id": "c05",
+  "cap": "Cât de aproape",
+  "cine": "N",
+  "tip": "R",
+  "text": "Pe douăzeci și opt, serviciul rus de informații a spus unde ar cădea primele lovituri. Pe radare din Polonia și din România.",
+  "misca": "o antenă generică se rotește în ceață"
+ },
+ {
+  "id": "c06",
+  "cap": "Cât de aproape",
+  "cine": "N",
+  "tip": "R",
+  "text": "Dacă NATO ar ataca Rusia. Acel „dacă” contează.",
+  "misca": "antena se oprește"
+ },
+ {
+  "id": "c07",
+  "cap": "Cât de aproape",
+  "cine": "N",
+  "tip": "R",
+  "text": "Șeful Armatei Române spunea, în două mii douăzeci și cinci, că un atac direct e puțin probabil. Dar nu exclus.",
+  "misca": "o balanță care nu se așază"
+ },
+ {
+  "id": "c08",
+  "cap": "Cât de aproape",
+  "cine": "N",
+  "tip": "R",
+  "text": "Deci nimeni nu-ți poate spune cinstit „vine”. Și nimeni nu-ți poate spune „sigur nu”.",
+  "misca": "ace de busolă care tremură"
+ },
+ {
+  "id": "c09",
+  "cap": "Cât de aproape",
+  "cine": "N",
+  "tip": "S",
+  "text": "Rămâne o întrebare mai mică. Și mai folositoare. Ce faci în primele șase minute?",
+  "misca": "cronometrul pornește"
+ },
+ {
+  "id": "d01",
+  "cap": "Ora zero",
+  "cine": "N",
+  "tip": "S",
+  "text": "Unu și cincizeci și doi. Blocul doarme.",
+  "misca": "blocul 3D, o singură lumină, la parter"
+ },
+ {
+  "id": "d02",
+  "cap": "Ora zero",
+  "cine": "N",
+  "tip": "S",
+  "text": "Întâi, telefoanele. Apoi, sirena. Cincisprezece sunete scurte. Așa sună alarma aeriană.",
+  "misca": "sirena de pe acoperiș; porumbeii își iau zborul"
+ },
+ {
+  "id": "d03",
+  "cap": "Ora zero",
+  "cine": "N",
+  "tip": "S",
+  "text": "Irina are de ales. Patru etaje pe scări, cu un om de șaptezeci și opt de ani. Sau holul.",
+  "misca": "două căi luminate în blocul secționat"
+ },
+ {
+  "id": "d04",
+  "cap": "Ora zero",
+  "cine": "N",
+  "tip": "S",
+  "text": "Sfatul oficial e simplu. Adăpost, dacă ajungi. Dacă nu, înăuntru. Departe de geamuri și de zidurile dinspre stradă.",
+  "misca": "geamul se stinge, holul se aprinde"
+ },
+ {
+  "id": "d05",
+  "cap": "Ora zero",
+  "cine": "N",
+  "tip": "S",
+  "text": "Radu e la balcon. Filmează.",
+  "misca": "silueta lui, telefonul ridicat"
+ },
+ {
+  "id": "d06",
+  "cap": "Ora zero",
+  "cine": "N",
+  "tip": "S",
+  "text": "Dumitru caută borcanul.",
+  "misca": "șuruburile se varsă pe gresie"
+ },
+ {
+  "id": "d07",
+  "cap": "Ora zero",
+  "cine": "D",
+  "tip": "S",
+  "text": "Unde l-am pus, frate?",
+  "misca": "mâini printre șuruburi"
+ },
+ {
+  "id": "d08",
+  "cap": "Ora zero",
+  "cine": "N",
+  "tip": "S",
+  "text": "Trei minute.",
+  "misca": "cronometrul"
+ },
+ {
+  "id": "d09",
+  "cap": "Ora zero",
+  "cine": "N",
+  "tip": "S",
+  "text": "Scara se umple. Papuci. Pături. O pisică într-un rucsac.",
+  "misca": "picioare pe trepte, pisica scoate capul"
+ },
+ {
+  "id": "d10",
+  "cap": "Ora zero",
+  "cine": "N",
+  "tip": "S",
+  "text": "Cinci.",
+  "misca": "lanterne care se leagănă"
+ },
+ {
+  "id": "d11",
+  "cap": "Ora zero",
+  "cine": "N",
+  "tip": "S",
+  "text": "Cheia intră în lacăt. Și nu se învârte.",
+  "misca": "mâna forțează; rugina se scutură"
+ },
+ {
+  "id": "e01",
+  "cap": "Ușa",
+  "cine": "N",
+  "tip": "S",
+  "text": "A doua oară, se învârte.",
+  "misca": "ușa grea scârțâie"
+ },
+ {
+  "id": "e02",
+  "cap": "Ușa",
+  "cine": "N",
+  "tip": "S",
+  "text": "Înăuntru: biciclete. Borcane. O canapea. Un brad de plastic.",
+  "misca": "lanterna trece de la un obiect la altul"
+ },
+ {
+  "id": "e03",
+  "cap": "Ușa",
+  "cine": "N",
+  "tip": "R",
+  "text": "România are șase mii cinci sute cincizeci și opt de adăposturi. Pe hârtie.",
+  "misca": "uși mici, multe, pe o planșă fără adrese"
+ },
+ {
+  "id": "e04",
+  "cap": "Ușa",
+  "cine": "N",
+  "tip": "R",
+  "text": "În noiembrie, erau complet funcționale o mie patruzeci și două.",
+  "misca": "ușile se închid pe rând"
+ },
+ {
+  "id": "e05",
+  "cap": "Ușa",
+  "cine": "N",
+  "tip": "R",
+  "text": "Un subsol ocupat trebuie golit în douăzeci și patru de ore.",
+  "misca": "un ceas mare"
+ },
+ {
+  "id": "e06",
+  "cap": "Ușa",
+  "cine": "N",
+  "tip": "S",
+  "text": "Ei au avut șase minute.",
+  "misca": "un ceas mic, lângă"
+ },
+ {
+  "id": "e07",
+  "cap": "Ușa",
+  "cine": "N",
+  "tip": "R",
+  "text": "La Kiev, în prima dimineață, oamenii au coborât la metrou. Cu pături, cu medicamente, cu animalele în brațe.",
+  "misca": "ARHIVĂ; apoi scări rulante, siluete"
+ },
+ {
+  "id": "e08",
+  "cap": "Ușa",
+  "cine": "N",
+  "tip": "R",
+  "text": "Mulți nu crezuseră nici ei că vine.",
+  "misca": "o mână ține o zgardă"
+ },
+ {
+  "id": "e09",
+  "cap": "Ușa",
+  "cine": "N",
+  "tip": "S",
+  "text": "Sus se aude o bubuitură. Departe.",
+  "misca": "praful cade din tavan"
+ },
+ {
+  "id": "e10",
+  "cap": "Ușa",
+  "cine": "N",
+  "tip": "S",
+  "text": "Nu mai spune nimeni nimic. Dumitru mută canapeaua.",
+  "misca": "toți pun mâna; canapeaua alunecă"
+ },
+ {
+  "id": "f01",
+  "cap": "Coada",
+  "cine": "N",
+  "tip": "S",
+  "text": "Dimineață. Blocul e întreg. Orașul e întreg.",
+  "misca": "soarele pe fațadă, un geam se deschide"
+ },
+ {
+  "id": "f02",
+  "cap": "Coada",
+  "cine": "N",
+  "tip": "S",
+  "text": "Dar jumătate de cartier e la coadă. La bancomat. La benzină. La farmacie.",
+  "misca": "coada înaintează cu un pas"
+ },
+ {
+  "id": "f03",
+  "cap": "Coada",
+  "cine": "N",
+  "tip": "S",
+  "text": "Radu pune mâna pe ultimele baxuri de apă. În spatele lui, o femeie cu un copil se uită la raftul gol.",
+  "misca": "raftul gol, o etichetă se leagănă"
+ },
+ {
+  "id": "f04",
+  "cap": "Coada",
+  "cine": "N",
+  "tip": "S",
+  "text": "Nu lipsa a golit raftul. Graba.",
+  "misca": "căruciorul se oprește"
+ },
+ {
+  "id": "f05",
+  "cap": "Coada",
+  "cine": "N",
+  "tip": "R",
+  "text": "Așa a fost și la Kiev, din prima zi.",
+  "misca": "ARHIVĂ: cozi, 24 februarie 2022"
+ },
+ {
+  "id": "f06",
+  "cap": "Coada",
+  "cine": "N",
+  "tip": "R",
+  "text": "Dar ceva n-a căzut. Cardurile. Banca centrală avea un plan făcut dinainte, iar plățile au mers.",
+  "misca": "un card, o lumină verde"
+ },
+ {
+  "id": "f07",
+  "cap": "Coada",
+  "cine": "N",
+  "tip": "R",
+  "text": "Asta înseamnă pregătire. Nici n-o observi. Doar că merge cardul.",
+  "misca": "bonul iese din aparat"
+ },
+ {
+  "id": "f08",
+  "cap": "Coada",
+  "cine": "N",
+  "tip": "S",
+  "text": "Radu se întoarce. Îi pune femeii un bax în brațe. Fără o vorbă.",
+  "misca": "două perechi de mâini"
+ },
+ {
+  "id": "g01",
+  "cap": "Masa lungă",
+  "cine": "N",
+  "tip": "S",
+  "text": "La București se hotărăște.",
+  "misca": "o masă lungă, scaune, siluete fără chip"
+ },
+ {
+  "id": "g02",
+  "cap": "Masa lungă",
+  "cine": "N",
+  "tip": "R",
+  "text": "Președintele poate institui starea de asediu. Prin decret, semnat și de premier. Apoi, în cel mult cinci zile, cere votul Parlamentului.",
+  "misca": "penița, o foaie fără text lizibil, o ușă dublă"
+ },
+ {
+  "id": "g03",
+  "cap": "Masa lungă",
+  "cine": "N",
+  "tip": "R",
+  "text": "La Kiev, din prima seară, între zece noaptea și șapte dimineața n-ai mai avut voie pe stradă.",
+  "misca": "semafoare care clipesc în gol"
+ },
+ {
+  "id": "g04",
+  "cap": "Masa lungă",
+  "cine": "N",
+  "tip": "R",
+  "text": "Apoi, NATO. Articolul cinci. Toată lumea a auzit de el. Puțini l-au citit.",
+  "misca": "o foaie se întoarce"
+ },
+ {
+  "id": "g05",
+  "cap": "Masa lungă",
+  "cine": "N",
+  "tip": "R",
+  "text": "Spune că un atac asupra unuia e un atac asupra tuturor. Adevărat.",
+  "misca": "steaguri pe aceeași sfoară"
+ },
+ {
+  "id": "g06",
+  "cap": "Masa lungă",
+  "cine": "N",
+  "tip": "R",
+  "text": "Dar mai spune că fiecare ajută așa cum crede că e nevoie.",
+  "misca": "steagurile se mișcă diferit în vânt"
+ },
+ {
+  "id": "g07",
+  "cap": "Masa lungă",
+  "cine": "N",
+  "tip": "R",
+  "text": "Poate trimite mult. Poate trimite puțin.",
+  "misca": "o balanță; o greutate mare, una mică"
+ },
+ {
+  "id": "g08",
+  "cap": "Masa lungă",
+  "cine": "N",
+  "tip": "R",
+  "text": "A fost folosit o singură dată. După unsprezece septembrie. Pentru America.",
+  "misca": "două coloane de lumină, noaptea"
+ },
+ {
+  "id": "g09",
+  "cap": "Masa lungă",
+  "cine": "N",
+  "tip": "R",
+  "text": "La noi erau deja, în două mii douăzeci și cinci, vreo mie cinci sute de militari aliați. Și s-a exersat cum ajung la cinci mii.",
+  "misca": "un tren cu prelate trece printr-o gară de munte"
+ },
+ {
+  "id": "g10",
+  "cap": "Masa lungă",
+  "cine": "N",
+  "tip": "S",
+  "text": "Dar până vin, trec zile. Iar primele zile sunt ale noastre.",
+  "misca": "șinele goale, soarele apune"
+ },
+ {
+  "id": "h01",
+  "cap": "Radu",
+  "cine": "N",
+  "tip": "S",
+  "text": "A doua zi, cineva bate la Radu.",
+  "misca": "umbra de sub ușă"
+ },
+ {
+  "id": "h02",
+  "cap": "Radu",
+  "cine": "R",
+  "tip": "S",
+  "text": "Nu e războiul meu.",
+  "misca": "lanțul de la ușă"
+ },
+ {
+  "id": "h03",
+  "cap": "Radu",
+  "cine": "N",
+  "tip": "R",
+  "text": "Dar legea nu întreabă al cui e. La mobilizare, la război sau în stare de asediu, armata redevine obligatorie.",
+  "misca": "bocanci noi, șiruri, pe un raft"
+ },
+ {
+  "id": "h04",
+  "cap": "Radu",
+  "cine": "N",
+  "tip": "R",
+  "text": "Pentru bărbații apți, între douăzeci și treizeci și cinci de ani. Și pot fi chemați rezerviștii.",
+  "misca": "o rolă de sârmă, un gard, siluete la rând"
+ },
+ {
+  "id": "h05",
+  "cap": "Radu",
+  "cine": "N",
+  "tip": "R",
+  "text": "Are și scutiri. De pildă, pentru cel care e singurul sprijin al unei familii în nevoie.",
+  "misca": "o masă cu o singură farfurie în plus"
+ },
+ {
+  "id": "h06",
+  "cap": "Radu",
+  "cine": "N",
+  "tip": "R",
+  "text": "Și are loc pentru cine nu poate, din credință sau din conștiință, să ridice arma. Slujește altfel.",
+  "misca": "o targă, două perechi de mâini"
+ },
+ {
+  "id": "h07",
+  "cap": "Radu",
+  "cine": "N",
+  "tip": "R",
+  "text": "Mașina lui poate fi luată. Temporar. Cu acte și cu despăgubire.",
+  "misca": "cheia mașinii pe o tejghea"
+ },
+ {
+  "id": "h08",
+  "cap": "Radu",
+  "cine": "N",
+  "tip": "S",
+  "text": "Radu are treizeci și patru de ani.",
+  "misca": "un buletin fără date, întors"
+ },
+ {
+  "id": "h09",
+  "cap": "Radu",
+  "cine": "N",
+  "tip": "S",
+  "text": "Se așază pe trepte, lângă Dumitru.",
+  "misca": "două spinări, pe scară"
+ },
+ {
+  "id": "h10",
+  "cap": "Radu",
+  "cine": "D",
+  "tip": "S",
+  "text": "Ți-e frică?",
+  "misca": "mâna lui rupe un covrig"
+ },
+ {
+  "id": "h11",
+  "cap": "Radu",
+  "cine": "R",
+  "tip": "S",
+  "text": "Tu ce crezi?",
+  "misca": "firimituri"
+ },
+ {
+  "id": "h12",
+  "cap": "Radu",
+  "cine": "N",
+  "tip": "S",
+  "text": "Dumitru îi dă jumătate de covrig.",
+  "misca": "covrigul trece dintr-o mână în alta"
+ },
+ {
+  "id": "i01",
+  "cap": "Noaptea a doua",
+  "cine": "N",
+  "tip": "S",
+  "text": "A doua noapte. Curentul cade.",
+  "misca": "blocul se stinge etaj cu etaj"
+ },
+ {
+  "id": "i02",
+  "cap": "Noaptea a doua",
+  "cine": "N",
+  "tip": "S",
+  "text": "Pe telefoane apare un filmuleț. Patruzeci de secunde. Coloane de mașini, pe un pod.",
+  "misca": "un ecran neclar, reflectat într-un geam"
+ },
+ {
+  "id": "i03",
+  "cap": "Noaptea a doua",
+  "cine": "V",
+  "tip": "S",
+  "text": "Au trecut podul!",
+  "misca": "o ușă izbită"
+ },
+ {
+  "id": "i04",
+  "cap": "Noaptea a doua",
+  "cine": "N",
+  "tip": "S",
+  "text": "Îl trimite unul care se temea de război. Și unul care râdea de el.",
+  "misca": "două degete apasă deodată"
+ },
+ {
+  "id": "i05",
+  "cap": "Noaptea a doua",
+  "cine": "N",
+  "tip": "S",
+  "text": "În câteva minute, toată scara fuge. Genți. Copii. Cineva cade.",
+  "misca": "blocul secționat, puhoi pe trepte"
+ },
+ {
+  "id": "i06",
+  "cap": "Noaptea a doua",
+  "cine": "N",
+  "tip": "S",
+  "text": "Irina strigă. N-o aude nimeni.",
+  "misca": "o lanternă lovită de podea"
+ },
+ {
+  "id": "i07",
+  "cap": "Noaptea a doua",
+  "cine": "D",
+  "tip": "S",
+  "text": "Stați! Cine a filmat asta?",
+  "misca": "umbra lui umple ușa"
+ },
+ {
+  "id": "i08",
+  "cap": "Noaptea a doua",
+  "cine": "N",
+  "tip": "S",
+  "text": "Dumitru nu crede nimic. Așa că nu crede nici asta.",
+  "misca": "tăcere; toți se întorc"
+ },
+ {
+  "id": "i09",
+  "cap": "Noaptea a doua",
+  "cine": "D",
+  "tip": "S",
+  "text": "Ce scrie pe indicatorul ăla?",
+  "misca": "degetele măresc imaginea"
+ },
+ {
+  "id": "i10",
+  "cap": "Noaptea a doua",
+  "cine": "N",
+  "tip": "S",
+  "text": "Nu scria în română. Filmulețul era vechi. Din altă țară.",
+  "misca": "ecranul se stinge în mâna cuiva"
+ },
+ {
+  "id": "i11",
+  "cap": "Noaptea a doua",
+  "cine": "N",
+  "tip": "R",
+  "text": "Se întâmplă pe bune. În primele paisprezece ore ale războiului din Ucraina, verificatorii găsiseră deja treizeci și patru de informații false.",
+  "misca": "ecrane care se aprind ca niște chibrituri"
+ },
+ {
+  "id": "i12",
+  "cap": "Noaptea a doua",
+  "cine": "N",
+  "tip": "S",
+  "text": "În noaptea aceea, peste bloc n-a căzut nimic. Și totuși, era să moară oameni.",
+  "misca": "un pantof de copil pe trepte; o mână îl ridică"
+ },
+ {
+  "id": "i13",
+  "cap": "Noaptea a doua",
+  "cine": "N",
+  "tip": "S",
+  "text": "I-a oprit omul care nu crede.",
+  "misca": "Dumitru, singur pe scară, răsuflă"
+ },
+ {
+  "id": "j01",
+  "cap": "Ziua a treia",
+  "cine": "N",
+  "tip": "S",
+  "text": "A treia dimineață. Irina se întoarce din gardă.",
+  "misca": "pași obosiți, zorii pe scară"
+ },
+ {
+  "id": "j02",
+  "cap": "Ziua a treia",
+  "cine": "N",
+  "tip": "S",
+  "text": "Radu cară apă la etajele de sus. Dumitru a golit subsolul.",
+  "misca": "bidoane, bicicletele la soare"
+ },
+ {
+  "id": "j03",
+  "cap": "Ziua a treia",
+  "cine": "N",
+  "tip": "S",
+  "text": "Tatăl ei s-a rugat două nopți la rând. Și a ținut lanterna.",
+  "misca": "mâini bătrâne, împreunate pe o lanternă"
+ },
+ {
+  "id": "j04",
+  "cap": "Ziua a treia",
+  "cine": "N",
+  "tip": "S",
+  "text": "Nimeni n-a întrebat pe nimeni cu cine votează.",
+  "misca": "patru farfurii pe o masă în scară"
+ },
+ {
+  "id": "j05",
+  "cap": "Ziua a treia",
+  "cine": "N",
+  "tip": "S",
+  "text": "Au trecut șaptezeci și două de ore.",
+  "misca": "cronometrul se oprește"
+ },
+ {
+  "id": "j06",
+  "cap": "Ziua a treia",
+  "cine": "N",
+  "tip": "R",
+  "text": "Exact pentru atât îți spun și autoritățile să te poți descurca singur. Trei zile.",
+  "misca": "trei sticle de apă, soarele trece prin ele"
+ },
+ {
+  "id": "k01",
+  "cap": "Din nou",
+  "cine": "N",
+  "tip": "S",
+  "text": "Acum, dă timpul înapoi.",
+  "misca": "totul curge invers prin blocul secționat"
+ },
+ {
+  "id": "k02",
+  "cap": "Din nou",
+  "cine": "N",
+  "tip": "S",
+  "text": "Unu și cincizeci și doi. Același bloc. Aceleași telefoane.",
+  "misca": "geamurile se aprind iar, unul câte unul"
+ },
+ {
+  "id": "k03",
+  "cap": "Din nou",
+  "cine": "N",
+  "tip": "S",
+  "text": "Dar, cu o săptămână înainte, au pus câteva lucruri la locul lor.",
+  "misca": "o listă scrisă de mână pe avizier"
+ },
+ {
+  "id": "k04",
+  "cap": "Din nou",
+  "cine": "N",
+  "tip": "S",
+  "text": "Apă. Patru litri de om, pe zi.",
+  "misca": "bidoane umplute la chiuvetă"
+ },
+ {
+  "id": "k05",
+  "cap": "Din nou",
+  "cine": "N",
+  "tip": "S",
+  "text": "Un rucsac la ușă. Lanternă, medicamente, acte.",
+  "misca": "fermoarul se închide"
+ },
+ {
+  "id": "k06",
+  "cap": "Din nou",
+  "cine": "N",
+  "tip": "S",
+  "text": "Un loc de întâlnire, dacă nu mai merg telefoanele.",
+  "misca": "un copac din fața blocului"
+ },
+ {
+  "id": "k07",
+  "cap": "Din nou",
+  "cine": "N",
+  "tip": "S",
+  "text": "Și o cheie, într-un cui, la intrare. Cu etichetă.",
+  "misca": "cheia se leagănă și se liniștește"
+ },
+ {
+  "id": "k08",
+  "cap": "Din nou",
+  "cine": "N",
+  "tip": "S",
+  "text": "Scara coboară. Fără să alerge. Jos e lumină.",
+  "misca": "ușa deschisă, lumină caldă"
+ },
+ {
+  "id": "k09",
+  "cap": "Din nou",
+  "cine": "I",
+  "tip": "S",
+  "text": "Deci acum crezi?",
+  "misca": "umbrele lor pe zid"
+ },
+ {
+  "id": "k10",
+  "cap": "Din nou",
+  "cine": "D",
+  "tip": "S",
+  "text": "Nu.",
+  "misca": "pauză"
+ },
+ {
+  "id": "k11",
+  "cap": "Din nou",
+  "cine": "D",
+  "tip": "S",
+  "text": "Dar cheia las-o acolo.",
+  "misca": "el se uită spre cui"
+ },
+ {
+  "id": "k12",
+  "cap": "Din nou",
+  "cine": "N",
+  "tip": "S",
+  "text": "Poate nu va suna niciodată. La asta sperăm toți.",
+  "misca": "zorii peste bloc"
+ },
+ {
+  "id": "k13",
+  "cap": "Din nou",
+  "cine": "N",
+  "tip": "S",
+  "text": "Și atunci rămâi cu un subsol curat, cu niște apă și cu un vecin pe care îl știi pe nume.",
+  "misca": "un copil își ia bicicleta din subsolul gol"
+ },
+ {
+  "id": "k14",
+  "cap": "Din nou",
+  "cine": "N",
+  "tip": "R",
+  "text": "Galațiul a avut șase minute.",
+  "misca": "ceasul de la început"
+ },
+ {
+  "id": "k15",
+  "cap": "Din nou",
+  "cine": "N",
+  "tip": "S",
+  "text": "Întreabă mâine. La tine în bloc, cine are cheia?",
+  "misca": "cheia, în cui"
+ }
+]

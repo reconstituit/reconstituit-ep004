@@ -12,10 +12,10 @@
 | 0:06 | „Un om se uită la telefon și crede că vine vântul.” | Telefonul întors cu fața în jos. Lumina se stinge la loc |
 | 0:10 | *(un motor subțire, foarte departe)* „Nu era vântul.” | Perdeaua tremură. Geamul vibrează. Tăcere |
 | 0:14 | *(liniște totală 0,7 s, apoi lovitura)* | Exterior: lumina umple strada; tot blocul clipește |
-| 0:17 | „Șapte minute. Atât a avut Galațiul.” | Ceasul de perete, oprit la două fără un minut |
+| 0:17 | „Șase minute. Atât a avut Galațiul.” | Ceasul de perete, oprit la două fără un minut |
 | 0:21 | „N-a fost un film. A fost douăzeci și nouă mai. Și a fost o singură dronă.” | ARHIVĂ, cu sursa |
 | 0:26 | „Acum: dacă ar fi fost o sută?” | Harta în beznă; punctele se aprind până la București |
-| 0:30 | „Ai șapte minute. Adăpostul e la subsol. Cine are cheia?” | Scara blocului, în jos, pe întuneric. Un lacăt |
+| 0:30 | „Ai șase minute. Adăpostul e la subsol. Cine are cheia?” | Scara blocului, în jos, pe întuneric. Un lacăt |
 
 Titlul cade pe lacăt. Muzica (`heist`) abia de la 0:30; până acolo, doar sunete.
 
@@ -37,7 +37,7 @@ Cearta lor pe scara blocului e motorul filmului. Nimeni nu câștigă; câștig�
 8. **Noaptea a doua (7:15–8:15), cel mai tare moment (`vault_run`).** Un filmuleț: „au trecut podul”. Oamenii coboară, se calcă. Era fals. Îl trimiseseră și cei care credeau, și cei care nu credeau. Dumitru e cel care oprește scara: „Stați. Cine a filmat asta?” Neîncrederea lui îi salvează.
 9. **Ziua 3 (8:15–8:50).** Cine vine și de ce primele zile sunt ale noastre.
 10. **Răsturnarea (8:50–9:45, `memory_piano`).** Dăm timpul înapoi. Unu și cincizeci și doi. Același bloc, același mesaj. Dar cheia atârnă la intrare, cu etichetă. Rucsacul e la ușă. Irina coboară cu tatăl. Lumina e aprinsă jos.
-   „Nu știm dacă va suna vreodată. Știm că au fost șapte minute.”
+   „Nu știm dacă va suna vreodată. Știm că au fost șase minute.”
    Jos, Irina: „Deci acum crezi?” Dumitru: „Nu. Dar cheia las-o acolo.”
    Ultima imagine: cheia în cui. *Întreabă mâine cine o are pe a ta.*
 
@@ -46,7 +46,7 @@ Blocul care se aprinde · geamul care vibrează · scara spre lacăt · blocul s
 
 ## Atenție
 - În apartamentul lovit la Galați erau o mamă și copilul ei: nu îi arătăm și nu îi pomenim ca personaje; de aceea Irina e cu tatăl.
-- Ora impactului: 01:59 (Monitorul de Galați), 02:02 (Observator); alerta 01:52 (Radio România, Kanal D). „Șapte minute” ține doar pe varianta 01:59: se confirmă cu MApN sau devine „mai puțin de zece minute”.
+- Ora impactului: 01:59 (Monitorul de Galați), 02:02 (Observator); alerta 01:52 (Radio România, Kanal D). „Șase minute” ține doar pe varianta 01:59: se confirmă cu MApN sau devine „mai puțin de zece minute”.
 - „Dacă ar fi fost o sută” se aude mereu cu eticheta „Scenariu”.
 - Muzica: `heist` 0:30, `vault_run` scena 8, `memory_piano` final; 35–40% din durată.
 - Short: primele 30 de secunde merg aproape neschimbate pe vertical (fără armă în imagine, pentru TikTok).

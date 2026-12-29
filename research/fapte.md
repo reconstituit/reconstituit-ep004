@@ -7,7 +7,7 @@ Tărie: A = instituție sau mai multe redacții; B = o singură sursă bună; C 
 | 28/29 mai 2026: F-16 decolează la 01:19 de la Fetești | MApN prin TVR Info, Viața Liberă | A |
 | alarme aeriene: 01:48 Tulcea, 01:50 Galați | ministrul de Interne, PS News | B |
 | ~02:00: o dronă Geran-2, cu încărcătură, lovește un bloc de 10 etaje din Mazepa, Galați; incendiu la etajul 10, stins până la 02:33 | Agerpres, Viața Liberă, TVR Info | A |
-| RO-Alert la 01:52; impact 01:59 sau 02:02, după sursă | Radio România Actualități, Monitorul de Galați, Observator | A / ora impactului C |
+| **detectată 01:46; intră în România și RO-Alert la 01:52; impact 01:58 → șase minute** (alte surse: 01:59, 02:02) | conferința MApN prin TVR Info; Radio România | A |
 | un locatar a crezut că e alertă de vânt | Monitorul de Galați | B |
 | doi răniți; aproximativ 70 de evacuați (alte surse: peste 200) | Agerpres; Lifebag | A / cifra mare C |
 | CSAT îl expulzează pe consulul general rus la Constanța | Agerpres | A |
@@ -36,7 +36,9 @@ Tărie: A = instituție sau mai multe redacții; B = o singură sursă bună; C 
 ## Legea
 | Legea 446/2006, modificată; promulgată 9 ian 2026: prezentare la locul, data și ora din ordin | BZI; de citit în MO | B |
 |---|---|---|
-| încorporabili: bărbați 20–35 de ani; cei plecați temporar: 15 zile | Europa Liberă, proiectul MApN | C până la MO |
+| obligatoriu la mobilizare, război, asediu: bărbați apți 20–35 de ani (art. 3 alin. 5, art. 7, forma din 12 ian 2026); cei plecați temporar: 15 zile de la notificare | Portalul Legislativ; Sintact; MO 10/9.I.2026 | A |
+| scutire pentru unicul întreținător, în cazuri anume (art. 32–33); serviciu alternativ din motive de conștiință (art. 4) | Legea 446/2006, MApN | A |
+| starea de asediu: decret al președintelui, contrasemnat de premier; Parlamentul în cel mult 5 zile | Constituția art. 93; OUG 1/1999 | A |
 | rezervă: gradați până la 55 de ani, cadre până la maximum 63 | oficial MApN, Alba24 | B |
 | rechiziții, temporare, cu despăgubire: Legea 132/1997 | legeaz.net | A |
 
@@ -61,3 +63,6 @@ Tărie: A = instituție sau mai multe redacții; B = o singură sursă bună; C 
 
 ## De găsit
 Curentul și apa în Ucraina, zilele 1–3 · evaluarea MApN din 2026 · textul legii în MO · cine decide starea de asediu și în cât timp (OUG 1/1999) · copiii la școală și evacuarea.
+
+- În primele 14 ore ale invaziei, 34 de informații false găsite de verificatori: TheJournal.ie, 24 feb 2022 (A).
+- MApN: 139 de atacuri lângă graniță în 2026, față de 28 în 2025: Adevărul, 29 dec 2026 (de citit comunicatul).

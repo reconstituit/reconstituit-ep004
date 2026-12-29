@@ -13,7 +13,7 @@ Tărie: A = instituție sau mai multe redacții; B = o singură sursă bună; C 
 | CSAT îl expulzează pe consulul general rus la Constanța | Agerpres | A |
 | SUA ar fi cerut României să nu activeze articolul 4 | „surse Euronews” | C, doar atribuit |
 | 15/16 dec 2026: RO-Alert în 14 județe; erau baloane meteorologice | Adevărul | B |
-| 18 dec 2026: trei nave comerciale lovite de drone lângă Sulina (Oris Sofi, GMA Sultan, Queen B II); 13 din 14 marinari salvați de pe prima, căpitanul dispărut | MAE, MApN, Radio Moldova | A |
+| 18 dec 2026: trei nave comerciale lovite de drone lângă Sulina (Oris Sofi, GMA Sultan, Queen B II); 13 din 14 marinari salvați de pe prima; căpitanul, dat dispărut, a fost găsit rănit (Republica, 19 dec) | MAE, MApN, Radio Moldova | A |
 | România indică responsabilitatea Rusiei; NATO o citează | purtătoarea de cuvânt NATO, Digi24 | A |
 | 26–29 dec: 13 RO-Alert (9 Tulcea, 4 Galați), 10 misiuni de poliție aeriană | MApN | A |
 | 28 dec: SVR spune că primele lovituri ar viza radarele TRL-4D din România și Polonia, DACĂ NATO ar ataca Rusia | TASS prin Agerpres, HotNews | A; condiția se spune mereu |
@@ -21,6 +21,7 @@ Tărie: A = instituție sau mai multe redacții; B = o singură sursă bună; C 
 ## Cât de probabil
 | Șeful Armatei, gen. Vlad (oct 2025): atac direct asupra NATO „puțin probabil”, dar neexclus; țara poate rezista | Euronews România, G4Media | A, dar vechi: de căutat evaluarea din 2026 |
 |---|---|---|
+| ambasadorul rus (21 dec 2026): Moscova nu ia în calcul un război cu România, dacă nu îl provoacă Bucureștiul | Economistul, prin Adevărul și Realitatea | A, poziție de parte |
 | MApN (29 dec 2026): fără motive de alarmare nejustificată | Aleph News, Newsweek | A |
 | INSCOP feb 2026: 13,5% cred că țara e pregătită; 48% ar lupta; ~20% ar pleca | INSCOP | A |
 

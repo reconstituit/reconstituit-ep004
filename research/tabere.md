@@ -28,3 +28,10 @@ Citit sub videourile altora (parafrazat): cel mai apreciat comentariu serios de 
 7. Critica statului rămâne (adăposturile), cu cifre. Greșeala din 15 decembrie se recunoaște, cu motivul: alerta s-a dat înainte să se știe ce e.
 8. Fără fatalism și fără vină: pregătirea arătată costă puțin (apă, o cheie, un loc de întâlnire).
 9. Proba finală: scenariul citit de patru ori, câte o dată cu ochii fiecărei tabere; orice replică la care unul s-ar ridica de la masă se rescrie sau se susține cu sursă.
+
+## Citirea de patru ori (30 dec, 00:55)
+- Irina: pericolul e luat în serios, drona e numită rusească, legea e spusă. Trece.
+- Radu: „Nu e războiul nostru” rămâne nepedepsit; legea e spusă fără dojană, cu scutiri și serviciu alternativ; el ajută primul. Trece.
+- Dumitru: are dreptate la baloane și salvează scara. „Nu crede nimic” → „nu crede nimic pe cuvânt”, ca să nu pară încăpățânat.
+- Tatăl: credința nu e ironizată; se roagă și ține lanterna. Trece.
+- Știut și păstrat: „războiul din Ucraina, pornit de Rusia” poate deranja o parte din public; e fapt, se spune o singură dată.

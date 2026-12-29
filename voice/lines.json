@@ -108,7 +108,7 @@
   "cap": "Omul cu cheia",
   "cine": "N",
   "tip": "S",
-  "text": "Dumitru nu crede că vine vreun război.",
+  "text": "Dumitru e convins că nu vine niciun război.",
   "misca": "el, din spate, udă florile din scară"
  },
  {
@@ -740,7 +740,7 @@
   "cap": "Noaptea a doua",
   "cine": "N",
   "tip": "S",
-  "text": "Dumitru nu crede nimic. Așa că nu crede nici asta.",
+  "text": "Dumitru nu crede nimic pe cuvânt. Așa că nu crede nici asta.",
   "misca": "tăcere; toți se întorc"
  },
  {
@@ -780,7 +780,7 @@
   "cap": "Noaptea a doua",
   "cine": "N",
   "tip": "S",
-  "text": "I-a oprit omul care nu crede.",
+  "text": "I-a oprit omul care nu crede orice.",
   "misca": "Dumitru, singur pe scară, răsuflă"
  },
  {

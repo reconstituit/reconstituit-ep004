@@ -29,7 +29,7 @@
 ## Omul cu cheia
 - Cheia e la Dumitru, administratorul. O ține într-un borcan, printre șuruburi. `S`
   _o mână cotrobăie în borcan_
-- Dumitru nu crede că vine vreun război. `S`
+- Dumitru e convins că nu vine niciun război. `S`
   _el, din spate, udă florile din scară_
 - **D:** Ne sperie degeaba. Data trecută erau baloane. `S`
   _stropitoarea se oprește_
@@ -201,7 +201,7 @@
   _o lanternă lovită de podea_
 - **D:** Stați! Cine a filmat asta? `S`
   _umbra lui umple ușa_
-- Dumitru nu crede nimic. Așa că nu crede nici asta. `S`
+- Dumitru nu crede nimic pe cuvânt. Așa că nu crede nici asta. `S`
   _tăcere; toți se întorc_
 - **D:** Ce scrie pe indicatorul ăla? `S`
   _degetele măresc imaginea_
@@ -211,7 +211,7 @@
   _ecrane care se aprind ca niște chibrituri_
 - În noaptea aceea, peste bloc n-a căzut nimic. Și totuși, era să moară oameni. `S`
   _un pantof de copil pe trepte; o mână îl ridică_
-- I-a oprit omul care nu crede. `S`
+- I-a oprit omul care nu crede orice. `S`
   _Dumitru, singur pe scară, răsuflă_
 
 ## Ziua a treia

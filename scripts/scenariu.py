@@ -16,7 +16,7 @@ a|N|S|Dacă, într-o noapte, ai avea și tu șase minute?|scara se întunecă, t
 a|N|S|Adăpostul e încuiat.|lacătul se leagănă
 a|N|S|Cine are cheia?|TITLU pe lacăt
 b|N|S|Cheia e la Dumitru, administratorul. O ține într-un borcan, printre șuruburi.|o mână cotrobăie în borcan
-b|N|S|Dumitru nu crede că vine vreun război.|el, din spate, udă florile din scară
+b|N|S|Dumitru e convins că nu vine niciun război.|el, din spate, udă florile din scară
 b|D|S|Ne sperie degeaba. Data trecută erau baloane.|stropitoarea se oprește
 b|N|R|Și are dreptate. Pe cincisprezece decembrie, paisprezece județe au primit alerta. Erau două baloane meteorologice.|două baloane trec printre nori, pe hartă se aprind județele
 b|N|R|Mesajul plecase înainte să se știe ce e pe cer.|un punct pe un ecran devine balon
@@ -95,12 +95,12 @@ i|N|S|Îl trimite unul care se temea de război. Și unul care râdea de el.|dou
 i|N|S|În câteva minute, toată scara fuge. Genți. Copii. Cineva cade.|blocul secționat, puhoi pe trepte
 i|N|S|Irina strigă. N-o aude nimeni.|o lanternă lovită de podea
 i|D|S|Stați! Cine a filmat asta?|umbra lui umple ușa
-i|N|S|Dumitru nu crede nimic. Așa că nu crede nici asta.|tăcere; toți se întorc
+i|N|S|Dumitru nu crede nimic pe cuvânt. Așa că nu crede nici asta.|tăcere; toți se întorc
 i|D|S|Ce scrie pe indicatorul ăla?|degetele măresc imaginea
 i|N|S|Nu scria în română. Filmulețul era vechi. Din altă țară.|ecranul se stinge în mâna cuiva
 i|N|R|Se întâmplă pe bune. În primele paisprezece ore ale războiului din Ucraina, verificatorii găsiseră deja treizeci și patru de informații false.|ecrane care se aprind ca niște chibrituri
 i|N|S|În noaptea aceea, peste bloc n-a căzut nimic. Și totuși, era să moară oameni.|un pantof de copil pe trepte; o mână îl ridică
-i|N|S|I-a oprit omul care nu crede.|Dumitru, singur pe scară, răsuflă
+i|N|S|I-a oprit omul care nu crede orice.|Dumitru, singur pe scară, răsuflă
 j|N|S|A treia dimineață. Irina se întoarce din gardă.|pași obosiți, zorii pe scară
 j|N|S|Radu cară apă la etajele de sus. Dumitru a golit subsolul.|bidoane, bicicletele la soare
 j|N|S|Tatăl ei s-a rugat două nopți la rând. Și a ținut lanterna.|mâini bătrâne, împreunate pe o lanternă

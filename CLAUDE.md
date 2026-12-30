@@ -17,3 +17,6 @@ Pornit la cererea proprietarului, 30 dec 2026, 00:29, în paralel cu Cuba. Titlu
 - Sfaturile vin doar din DSU, IGSU, fiipregatit.ro. Faptele juridice se citesc în Monitorul Oficial înainte de voce.
 - Ambele păreri despre probabilitate; fără verdict politic. Personajele sunt inventate și se spune asta.
 - Știrile se reverifică în dimineața publicării.
+
+## Stadiu (30 dec, 03:25)
+Filmul e gata și verificat pe cadre: Release `ep004-render-1`. Pachetul: `episodes/publish/`, miniaturi `thumbnails/`. Nepublicat.

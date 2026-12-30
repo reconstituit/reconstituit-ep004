@@ -20,3 +20,5 @@ Pornit la cererea proprietarului, 30 dec 2026, 00:29, în paralel cu Cuba. Titlu
 
 ## Stadiu (30 dec, 03:25)
 Filmul e gata și verificat pe cadre: Release `ep004-render-1`. Pachetul: `episodes/publish/`, miniaturi `thumbnails/`. Nepublicat.
+
+**4K (30 dec, 12:00):** Release `ep004-4k-1`, 9:00, verificat pe cadre și sunet. Pachetul: `episodes/publish/`, miniaturi `thumbnails/`. Nepublicat; publicarea o decide proprietarul.
